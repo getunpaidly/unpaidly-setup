@@ -14,7 +14,7 @@ h2{font-size:21px;margin:34px 0 10px}
 .sub{color:#cbd5e1;margin:0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:24px}.tbl table,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}.tbl thead{display:none}.tbl tr:first-child{display:none}.tbl tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:8px 10px;background:#fff}.tbl td{border:none;padding:3px 0}.tbl td::before{content:attr(data-h) ": ";font-weight:700}}
 .price{font-size:30px;font-weight:700;color:var(--acc)}
 .btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:600;margin-top:8px}
 .btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
@@ -57,9 +57,9 @@ a{color:#15803d}
 <p><span class="tag">Fictional example</span> The client names and amounts below are invented to show the format. They are not real customers.</p>
 <div class="tbl"><table>
 <tr><th>Invoice</th><th>Client</th><th>Amount</th><th>Due</th><th>Days late</th><th>Next step</th></tr>
-<tr><td>INV-014</td><td>Northwind Studio (fictional)</td><td>$850</td><td>Nov 12</td><td>27</td><td>Firm reminder, send Dec 10</td></tr>
-<tr><td>INV-017</td><td>Harbor Cafe (fictional)</td><td>$300</td><td>Nov 28</td><td>11</td><td>Friendly reminder, send Dec 10</td></tr>
-<tr><td>INV-009</td><td>Lumo Labs (fictional)</td><td>$1,200</td><td>Oct 30</td><td>40</td><td>Final reminder, send Dec 11, then phone call</td></tr>
+<tr><td data-h="Invoice">INV-014</td><td data-h="Client">Northwind Studio (fictional)</td><td data-h="Amount">$850</td><td data-h="Due">Nov 12</td><td data-h="Days late">27</td><td data-h="Next step">Firm reminder, send Dec 10</td></tr>
+<tr><td data-h="Invoice">INV-017</td><td data-h="Client">Harbor Cafe (fictional)</td><td data-h="Amount">$300</td><td data-h="Due">Nov 28</td><td data-h="Days late">11</td><td data-h="Next step">Friendly reminder, send Dec 10</td></tr>
+<tr><td data-h="Invoice">INV-009</td><td data-h="Client">Lumo Labs (fictional)</td><td data-h="Amount">$1,200</td><td data-h="Due">Oct 30</td><td data-h="Days late">40</td><td data-h="Next step">Final reminder, send Dec 11, then phone call</td></tr>
 </table></div>
 <p><b>Schedule rule used in the sample:</b> friendly at 1 to 14 days late, firm at 15 to 30 days, final after 30 days, each spaced 5 to 7 days apart. You can change the spacing.</p>
 <p><b>Friendly tone</b></p>
